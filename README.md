@@ -43,6 +43,7 @@ The key rule: the model only uses information Olist **already knows on the surve
 
 | File | What it is |
 |---|---|
+| `BANA_273_Final_Proj.ipynb` | Python notebook for the presentation version (naive Bayes, decision tree, logistic regression, with charts) |
 | `BANA_273_Team_6_Final_Report-1.pdf` | Full report, with all the Python code in Appendix A |
 | `Team_6_BANA_273_Olist_Slides.pdf` | Presentation slides |
 
