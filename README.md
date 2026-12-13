@@ -8,6 +8,10 @@ Olist is a Brazilian online marketplace. After delivery, every customer gets a s
 
 **Can we flag those unhappy customers on the day the survey is sent, so customer service can step in first?**
 
+![Share of orders rated 1-2 stars: 9% when delivered on time vs 62% when late](chart_low_ratings_late_vs_on_time.png)
+
+*Late deliveries get a low rating about 7 times as often as on-time ones (from our presentation).*
+
 ## Data
 
 Olist's public e-commerce dataset ([Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)): 9 linked tables (orders, items, payments, reviews, customers, sellers, products, locations, categories), combined into **one row per order for 95,299 delivered orders (2016–2018)**.
